@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/ddsopian018-hue/u-geanvitor1-cat-s-out-of-office-aa7fccc5/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/ddsopian018-hue/u-geanvitor1-cat-s-out-of-office-aa7fccc5/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
-A one-line cat out-of-office auto-reply built on the silent-standup-promotion hinge: the cat covers its vacationing owner's meeting by staring at the camera for exactly 41 minutes and gets promoted for it.
+A one-line cat out-of-office auto-reply built on the keyboard-blanket-gibberish hinge: the cat is asleep on its vacationing owner's keyboard, so every email until Monday gets answered in warm, blanket-soft gibberish.
 
 ## Run it
 
