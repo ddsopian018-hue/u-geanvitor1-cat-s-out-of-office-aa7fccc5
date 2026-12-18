@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/ddsopian018-hue/u-geanvitor1-cat-s-out-of-office-aa7fccc5/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![reward](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/ddsopian018-hue/u-geanvitor1-cat-s-out-of-office-aa7fccc5/reward.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 
-A one-line cat out-of-office auto-reply built on the keyboard-blanket-gibberish hinge: the cat is asleep on its vacationing owner's keyboard, so every email until Monday gets answered in warm, blanket-soft gibberish.
+A one-line cat out-of-office auto-reply built on the fake-retreat-exposure hinge: the cat snitches that its owner, supposedly on a silent retreat until Monday, is hiding in the pantry halfway through her 3rd bag of cheese crisps.
 
 ## Run it
 
